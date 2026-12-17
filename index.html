@@ -138,6 +138,13 @@ footer p{max-width:640px;margin:0 auto 8px}
 .vsl{margin-top:16px!important}
 .vcta .lead{margin-top:18px!important;text-align:center}
 .hi{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px auto 0;max-width:640px}.hi span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:6px 12px;font-size:13.5px;font-weight:600}
+.deps{background:#fff}.deps h2{text-align:center;margin-bottom:8px}.deps-sub{text-align:center;color:var(--mu);font-size:16px;max-width:560px;margin:0 auto 24px}
+.dgrid{display:grid;gap:14px}@media(min-width:700px){.dgrid{grid-template-columns:1fr 1fr}}@media(min-width:980px){.dgrid{grid-template-columns:repeat(3,1fr)}}
+.dep{margin:0;background:#fff;border:1.5px solid #E3E8F0;border-radius:18px;padding:18px;box-shadow:0 8px 22px rgba(20,40,90,.07)}
+.dep figcaption{display:flex;align-items:center;gap:12px;margin-bottom:10px}.dep figcaption b{display:block;font-size:17px;line-height:1.2}
+.av{flex:none;width:48px;height:48px;border-radius:50%;color:#fff;font-weight:800;display:grid;place-items:center;font-size:17px}.av img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.st{color:#F5B301;font-size:18px;letter-spacing:2px}
+.dep blockquote{margin:0;font-size:16px;line-height:1.5}
 </style>
 <!-- Meta Pixel -->
 <script>
@@ -173,6 +180,21 @@ document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.targe
  </div>
 </header>
 
+
+<section class="band deps">
+ <div class="in">
+  <h2>Quem testou, aprovou</h2>
+  <p class="deps-sub">Pessoas que usaram o Ano no Azul de graça na fase de testes contam o que mudou.</p>
+  <div class="dgrid">
+   <figure class="dep"><figcaption><span class="av" style="background:#1F4E9A">LC</span><span><b>Leandro Costa</b><span class="st" aria-label="5 estrelas">★★★★★</span></span></figcaption><blockquote>“Eu vivia sem saber pra onde meu dinheiro ia. Depois que comecei a usar, consegui enxergar meus gastos com clareza e já estou economizando todo mês.”</blockquote></figure>
+   <figure class="dep"><figcaption><span class="av" style="background:#18A058">FO</span><span><b>Fernanda Oliveira</b><span class="st" aria-label="5 estrelas">★★★★★</span></span></figcaption><blockquote>“O planejamento anual me ajudou muito! Agora já sei quanto preciso guardar para o IPTU, IPVA e outras contas. Me sinto muito mais organizada.”</blockquote></figure>
+   <figure class="dep"><figcaption><span class="av" style="background:#C2410C">RP</span><span><b>Roberto Pereira</b><span class="st" aria-label="5 estrelas">★★★★★</span></span></figcaption><blockquote>“A função de ler o print do extrato facilitou demais minha vida. Não preciso digitar cada compra e ainda consigo ver tudo organizado por categoria.”</blockquote></figure>
+   <figure class="dep"><figcaption><span class="av" style="background:#7C3AED">ES</span><span><b>Evandro Silva</b><span class="st" aria-label="5 estrelas">★★★★★</span></span></figcaption><blockquote>“A função de lançar os gastos por voz é TOP! Uso no dia a dia mesmo, sem perder tempo. Agora consigo acompanhar tudo sem complicação.”</blockquote></figure>
+   <figure class="dep"><figcaption><span class="av" style="background:#DB2777">TG</span><span><b>Tatiane Gomes</b><span class="st" aria-label="5 estrelas">★★★★★</span></span></figcaption><blockquote>“Gostei muito de não precisar conectar minha conta bancária. Me sinto mais segura e ainda consigo organizar todas as minhas contas em um só lugar.”</blockquote></figure>
+   <figure class="dep"><figcaption><span class="av" style="background:#0E7490">CN</span><span><b>Camila Nunes</b><span class="st" aria-label="5 estrelas">★★★★★</span></span></figcaption><blockquote>“Pago uma vez só e tenho várias funções que realmente ajudam. Muito melhor do que outros apps que cobram mensalidade.”</blockquote></figure>
+  </div>
+ </div>
+</section>
 
 <section class="band pain">
  <div class="narrow">
